@@ -1,80 +1,127 @@
-# Hi, I'm Nakshathra V 👋
+# Hi, I'm Nakshathra V. 👋
 
-**M.Sc. Data Science & BioAI student at Digital University Kerala** with a background in **Botany & Biotechnology**.
+🎓 **M.Sc. Data Science & BioAI student at Digital University Kerala**  
+🧬 Background in **Botany & Biotechnology**  
+🤖 Interested in building AI-driven solutions across **Data Science, Bioinformatics, Healthcare AI, and Generative AI**.
 
-I’m interested in building practical projects at the intersection of **machine learning, computational biology, bioinformatics, and AI-assisted drug discovery**.
+I enjoy working with data, developing machine-learning models, exploring biomedical problems, and building practical AI applications.
 
-## Current Focus
+## 🔬 Areas of Interest
 
-- Machine Learning & Data Science
+- Data Science & Machine Learning
 - Bioinformatics & Computational Biology
-- Cheminformatics / AI for Drug Discovery
-- NLP and Computer Vision
-- Reproducible scientific workflows
+- AI for Drug Discovery & Cheminformatics
+- Healthcare Analytics & Medical AI
+- Generative AI, LLMs & RAG
+- Big Data Processing & Data Engineering
+- Knowledge Graphs & Graph-based AI
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-**Programming & Data:** Python, Pandas, NumPy, SQL  
-**Machine Learning:** scikit-learn, TensorFlow, classification, feature engineering, model evaluation  
-**Bioinformatics:** BLAST, NGS/RNA-Seq basics, Galaxy, UniProt, PDB, PubChem  
-**Cheminformatics:** RDKit, molecular fingerprints, docking workflows, molecular descriptors  
-**Tools & Platforms:** Git, GitHub, Google Cloud, BigQuery, Looker Studio, Streamlit
+**Programming & Data:** Python, SQL, Pandas, NumPy  
+**Machine Learning:** Scikit-learn, TensorFlow, XGBoost, LightGBM, Feature Engineering, Model Evaluation  
+**Deep Learning:** Neural Networks, CNNs, LSTM, Autoencoders  
+**Generative AI:** LLMs, RAG, Prompt Engineering, Embeddings  
+**Bioinformatics:** Biopython, BLAST, NGS/RNA-Seq fundamentals, UniProt, PDB  
+**Cheminformatics:** RDKit, Molecular Descriptors, Molecular Fingerprints, SMILES  
+**Big Data:** PySpark, Hadoop ecosystem fundamentals  
+**Databases & Visualization:** Neo4j, Streamlit, Matplotlib, Seaborn, Looker Studio  
+**Tools & Platforms:** Git, GitHub, Jupyter Notebook, Google Colab, Google Cloud
 
-## Selected Projects
+## 🚀 Featured Projects
 
-### ManufactureGuard — Surface Defect Classification
-**Team project**
+### 🧠 Medical AI Reasoning Benchmark
+**Individual project | Generative AI | Medical Question Answering**
 
-Classifies six steel surface-defect types using handcrafted texture features and classical ML.
+An experimental benchmark exploring the reasoning capabilities of AI models on complex medical question-answering tasks.
 
-**Methods:** LBP, GLCM, Gabor filters, SVM, Random Forest, Gradient Boosting, Streamlit
+**Technologies:** Python, LLM APIs, Benchmark Evaluation
 
-➡️ [View repository](https://github.com/nakshathravds25-ux/ManufactureGuard)
-
----
-
-### Email Spam Classification — NLP, ML & LSTM
-**Team project — my contribution: feature engineering and model training**
-
-Spam/ham classification pipeline using TF-IDF-based machine learning models and a Bidirectional LSTM, with Streamlit deployment.
-
-**Methods:** NLP preprocessing, TF-IDF, Naive Bayes, SVM, LSTM, Streamlit
-
-➡️ [View repository](https://github.com/nakshathravds25-ux/Predictive_Analytics_Project-3)
+🔗 [Repository](https://github.com/nakshathravds25-ux/medical-ai-reasoning-benchmark)
 
 ---
 
-### Personal Portfolio Website
+### 🧬 MoleculeScope
+**Individual project | BioAI | Machine Learning**
 
-A simple portfolio site for presenting my academic background, technical interests, and selected projects.
+A molecular activity prediction and prioritization application for BACE-1, combining cheminformatics features with machine learning.
 
-➡️ [View repository](https://github.com/nakshathravds25-ux/myprofilewebsite)
+**Technologies:** Python, RDKit, Scikit-learn, Streamlit
 
-## Currently Working On
+🔗 [Repository](https://github.com/nakshathravds25-ux/MoleculeScope)
 
-- **AMR therapeutics discovery** using knowledge graphs, ADMET prioritization, and molecular docking
-- **AI-assisted tryptanthrin analog screening** for anticancer drug discovery
-- **Prioris**, a PySpark-based Big Data framework for context-aware cyber-risk prioritization
-- **Multi-agent reasoning for complex medical question answering**
+---
 
-These projects will be added here as they reach reproducible implementation stages.
+### 🏥 QueueWise
+**Group project | Healthcare Analytics | Forecasting**
 
-## Education
+An uncertainty-aware forecasting and capacity-optimization framework designed to reduce diagnostic waiting-list pressure.
 
-**M.Sc. Data Science and BioAI**  
-Digital University Kerala · 2025–2027
+**Focus:** Healthcare analytics, forecasting, uncertainty-aware modelling, capacity optimization
 
-**B.Sc. Botany and Biotechnology**  
+---
+
+### ⚙️ PRIORIS
+**Big Data | PySpark | Cybersecurity Data Engineering**
+
+A vulnerability prioritization framework integrating vulnerability information and asset-related data to support context-aware risk prioritization.
+
+**My contribution:** CPE Dictionary 2.0 and CPE Match 2.0 data-processing pipeline.
+
+**Technologies:** PySpark, Python, Big Data Processing, Data Engineering
+
+---
+
+### 🌿 PhytoGraph
+**BioAI | Knowledge Graphs | Graph-Based Research**
+
+An AI-assisted phytochemical knowledge graph project exploring relationships between phytochemicals, biological targets, and antimicrobial-resistance research.
+
+**Technologies:** Neo4j, Knowledge Graphs, GraphRAG, Biomedical Data
+
+---
+
+### 🏭 ManufactureGuard
+**Team project | Machine Learning | Computer Vision**
+
+Surface defect classification using handcrafted texture features and classical machine-learning models.
+
+**My contribution:** Feature extraction and machine-learning development.
+
+**Technologies:** Python, LBP, GLCM, Gabor Filters, Scikit-learn, Streamlit
+
+🔗 [Repository](https://github.com/nakshathravds25-ux/ManufactureGuard)
+
+---
+
+## 🔭 Currently Working On
+
+- AI-assisted phytochemical research and antimicrobial-resistance knowledge graphs
+- Tryptanthrin analog generation for anticancer research
+- Big Data processing and vulnerability prioritization using PySpark
+- Healthcare analytics and forecasting
+- Biomedical AI and generative AI applications
+
+## 🎓 Education
+
+**M.Sc. Data Science & BioAI**  
+Digital University Kerala | 2025–2027
+
+**B.Sc. Botany & Biotechnology**  
 Mar Ivanios College, Kerala
 
-## Internship Interests
+## 💼 Internship Interests
 
-I am currently looking for **January 2027 internship opportunities** in:
+Currently exploring internship opportunities in:
 
-- Machine Learning / Data Science
-- Bioinformatics / Computational Biology
-- AI for Drug Discovery / Computational Chemistry
+- Data Science & Data Analytics
+- Machine Learning & AI
+- Bioinformatics & Computational Biology
+- Computational Biology / Drug Discovery
+- Healthcare AI
+- Generative AI & LLM Applications
+- Data Engineering & Big Data
 
 ---
 
-*I use this GitHub to document reproducible coursework, team projects, and independent work as I build deeper expertise across Data Science and BioAI.*
+📌 *I use GitHub to document my projects, experiments, and learning journey while building practical solutions at the intersection of biology and AI.*
