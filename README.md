@@ -2,7 +2,7 @@
 
 I'm an MSc Data Science & BioAI student at Digital University Kerala, with a background in Botany and Biotechnology.
 
-I'm learning and working with data science, machine learning, bioinformatics, and AI. Most of my projects are based on things I'm interested in—especially using data and AI to solve problems in biology, healthcare, and other areas.
+I'm learning and working with data science, machine learning, bioinformatics, and AI. Most of my projects are based on things I'm interested in, especially using data and AI to solve problems in biology, healthcare, and other areas.
 
 ## What I'm interested in
 
@@ -28,30 +28,30 @@ I'm learning and working with data science, machine learning, bioinformatics, an
 
 ## Projects
 
-### 🧠 Medical AI Reasoning Benchmark
+###  Medical AI Reasoning Benchmark
 An individual project where I worked on evaluating AI models on medical question-answering tasks and exploring how they handle complex questions.
 
 [Repository](https://github.com/nakshathravds25-ux/medical-ai-reasoning-benchmark)
 
-### 🧬 MoleculeScope
+###  MoleculeScope
 An ML application for predicting and prioritizing molecular activity against BACE-1. I used RDKit to work with molecular data and built the app using Streamlit.
 
 **Tools:** Python, RDKit, Scikit-learn, Streamlit
 
 [Repository](https://github.com/nakshathravds25-ux/MoleculeScope)
 
-### 🏥 QueueWise
+###  QueueWise
 A group project focused on predicting diagnostic waiting-list pressure and exploring how forecasting could help with capacity planning in healthcare.
 
-### ⚙️ PRIORIS
+###  PRIORIS
 A Big Data capstone project for vulnerability prioritization using data from sources such as NVD and CISA.
 
 **My part:** Working on the CPE Dictionary 2.0 and CPE Match 2.0 data-processing pipeline using Python and PySpark.
 
-### 🌿 PhytoGraph
+###  PhytoGraph
 A project focused on building a knowledge graph around phytochemicals and antimicrobial-resistance research. We use Neo4j to connect and explore information from different sources.
 
-### 🏭 ManufactureGuard
+###  ManufactureGuard
 A group project on classifying surface defects in steel using machine learning and texture-based features.
 
 **My contribution:** Feature extraction and ML work.
@@ -60,12 +60,6 @@ A group project on classifying surface defects in steel using machine learning a
 
 [Repository](https://github.com/nakshathravds25-ux/ManufactureGuard)
 
-## Currently working on
-
-- Phytochemical research and knowledge graphs for antimicrobial-resistance-related work
-- Generating and screening tryptanthrin analogs for an anticancer research project
-- Working on the PRIORIS Big Data pipeline
-- Healthcare analytics and forecasting projects
 
 ## Education
 
